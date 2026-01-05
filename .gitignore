@@ -1,0 +1,93 @@
+# =========================
+# Python / uv
+# =========================
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments (uv / venv / conda)
+.venv/
+venv/
+env/
+ENV/
+.conda/
+conda-env/
+
+# uv cache (common locations)
+.uv/
+.uv-cache/
+uv-cache/
+# If you use "uv pip install --cache-dir ..." keep that path ignored too
+# .cache/uv/
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+wheels/
+*.whl
+
+# Python tooling caches
+.pytest_cache/
+.mypy_cache/
+.pytype/
+.pyre/
+.ruff_cache/
+.cache/
+.coverage
+.coverage.*
+htmlcov/
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# =========================
+# Editors / IDEs
+# =========================
+.vscode/
+.idea/
+*.iml
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# =========================
+# Env / secrets
+# =========================
+.env
+.env.*
+*.env
+
+# Optional: local config files you don't want in git
+# config/settings.yaml
+
+# =========================
+# Project outputs
+# =========================
+outputs/
+out/
+logs/
+tmp/
+temp/
+
+# Data caches (uncomment if you have large local datasets)
+# data/
+# *.pkl
+# *.parquet
+# *.feather
+
+# =========================
+# Local notes
+# =========================
+notes/
